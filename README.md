@@ -1,13 +1,15 @@
 # Hi, I'm Monika
 
-I'm from India. For years, I'd open ChatGPT with a startup idea and talk through how I could build it. These days, I use Codex to build the parts I'm curious about. That's how I ended up building a tool for my own coding sessions.
+I'm from India. I used to spend hours talking through startup ideas with ChatGPT. These days I use Codex to build the parts I'm curious about.
 
-## [Context Weigh](https://github.com/ontaraai1207/context-weigh)
+The first tool I made started with a small frustration. I kept hitting usage limits while coding, and I couldn't tell how much of my project I actually needed to share for one bug fix.
 
-I kept hitting usage limits while coding. Whenever I had a small bug to fix, I'd look at the project and wonder, *how much of this do I actually need to share?*
+## What I'm building
 
-The first version of Context Weigh ranked files by size. That helped me spot the biggest ones, but I still had to figure out whether the file I was about to leave out was the one I needed.
+**[Context Weigh](https://github.com/ontaraai1207/context-weigh)** started as a script that listed my biggest files. That was handy until the biggest file was also the one I needed. Now I can describe a task, set a token budget and see which files fit and why. [Try it locally](https://github.com/ontaraai1207/context-weigh#try-it)
 
-Now I can give it a task and a token budget. It suggests files, explains why it picked them and shows me what didn't fit. It all runs locally, so I can try a few different ways of describing the bug before I send a single prompt.
+**[LinkProof](https://github.com/ontaraai1207/linkproof)** grew out of something easy to miss. A link can still look blue and underlined after a PDF export even if clicking it does nothing. I built a way to check the PDF against a Word document or a list of links. [Try an example](https://ontaraai1207.github.io/linkproof/)
 
-The part I'm most curious about now is what it misses. If you try it and spot a file you would have picked yourself, [tell me what clue gave it away](https://github.com/ontaraai1207/context-weigh/issues). A made-up example is perfect.
+**[ArtifactLens](https://github.com/ontaraai1207/artifactlens)** grew out of a developer’s report of a [deployment that failed after a successful upload](https://github.com/actions/upload-artifact/issues/614). I wanted to see exactly which files GitHub Actions would leave out. The sample shows how a tiny file inside a hidden folder can go missing. [Explore the report](https://ontaraai1207.github.io/artifactlens/demo.html)
+
+All three run locally. If one of them misses something you expected it to catch, I'd love to see a small example in the project's issues. Made-up filenames and links are perfect.
