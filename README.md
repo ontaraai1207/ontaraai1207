@@ -23,6 +23,6 @@ Here are four small contributions you can start with. Check the issue for an exi
 | Project | First contribution |
 | --- | --- |
 | AgentEnv Compare | [Test two paths pointing to the same executable](https://github.com/ontaraai1207/agentenv-compare/issues/2) |
-| Context Weigh | [Show CSS separately in token reports](https://github.com/ontaraai1207/context-weigh/issues/17) |
+| Context Weigh | [Suggest a file you’d keep in the 120-token challenge](https://github.com/ontaraai1207/context-weigh/issues/8) |
 | LinkProof | [Test finding a changed link by either URL](https://github.com/ontaraai1207/linkproof/issues/6) |
 | ArtifactLens | [Test how Escape and Clear filters differ](https://github.com/ontaraai1207/artifactlens/issues/6) |
