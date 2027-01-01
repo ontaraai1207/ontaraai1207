@@ -12,4 +12,17 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 **[ArtifactLens](https://github.com/ontaraai1207/artifactlens)** grew out of a developer’s report of a [deployment that failed after a successful upload](https://github.com/actions/upload-artifact/issues/614). I wanted to see exactly which files GitHub Actions would leave out. The sample shows how a tiny file inside a hidden folder can go missing. [Explore the report](https://ontaraai1207.github.io/artifactlens/demo.html) and [see if you can trace two files](https://github.com/ontaraai1207/artifactlens/issues/4).
 
-All three run locally. If you've used one more than once, what brought you back? If one of them misses something you expected it to catch, I'd love to see a small example in the project's issues. Made-up filenames and links are perfect.
+**[AgentEnv Compare](https://github.com/ontaraai1207/agentenv-compare)** checks why a command like Git might work in your terminal and disappear inside an AI coding agent. It compares where each environment finds the command without running it. [Read a sample report](https://github.com/ontaraai1207/agentenv-compare/blob/main/DEMO.txt) or [try the beta](https://github.com/ontaraai1207/agentenv-compare/releases/tag/v0.1.0-beta.1). [What did you check next?](https://github.com/ontaraai1207/agentenv-compare/issues/1)
+
+## Want to help?
+
+All four tools run locally. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
+
+Here are four small contributions you can start with. Check the issue for an existing volunteer before you begin.
+
+| Project | First contribution |
+| --- | --- |
+| AgentEnv Compare | [Test two paths pointing to the same executable](https://github.com/ontaraai1207/agentenv-compare/issues/2) |
+| Context Weigh | [Show CSS separately in token reports](https://github.com/ontaraai1207/context-weigh/issues/17) |
+| LinkProof | [Test finding a changed link by either URL](https://github.com/ontaraai1207/linkproof/issues/6) |
+| ArtifactLens | [Test how Escape and Clear filters differ](https://github.com/ontaraai1207/artifactlens/issues/6) |
