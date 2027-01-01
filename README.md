@@ -4,6 +4,8 @@ I'm from India. I used to spend hours talking through startup ideas with ChatGPT
 
 The first tool I made started with a small frustration. I kept hitting usage limits while coding, and I couldn't tell how much of my project I actually needed to share for one bug fix.
 
+[Try four local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md) · [Browse open starter tasks](https://github.com/issues?q=user%3Aontaraai1207+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
 ## What I'm building
 
 **[Context Weigh](https://github.com/ontaraai1207/context-weigh)** started as a script that listed my biggest files. That was handy until the biggest file was also the one I needed. Now I can describe a task, set a token budget and see which files fit and why. [Try the 120-token challenge](https://ontaraai1207.github.io/context-weigh/try.html#challenge) in your browser and [tell me which files you’d keep](https://github.com/ontaraai1207/context-weigh/issues/8).
@@ -16,7 +18,7 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 ## Want to help?
 
-All four tools run locally. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
+All four tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
 
 Here are four small contributions you can start with. Check the issue for an existing volunteer before you begin.
 
