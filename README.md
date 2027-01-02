@@ -49,9 +49,13 @@ All eight tools run locally. If one earns a spot in your workflow, a star on its
 
 ### Small contributions
 
-If you prefer to work on a concrete example, check the discussion for an existing volunteer first.
+[Browse open starter issues](https://github.com/issues?q=user%3Aontaraai1207+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Check the discussion for an existing volunteer before starting. If you try a demo and get stuck, a one-sentence report is welcome too.
 
-- Python · [Distinguish a deleted file from an omitted path](https://github.com/ontaraai1207/eol-lens/issues/1)
-- Documentation · [Show a two-page GitHub Actions export](https://github.com/ontaraai1207/runmatrix-review/issues/1)
-- Browser testing · [Try two different CSV delimiters](https://github.com/ontaraai1207/join-lens/issues/1)
-- Interface design · [Make incomplete monthly tables easier to spot](https://github.com/ontaraai1207/date-drift/issues/1)
+| Interest | Try a task |
+| --- | --- |
+| Python | [Test two pinned files at a token limit](https://github.com/ontaraai1207/context-weigh/issues/19) · [Check staged and unstaged edits in a Git worktree](https://github.com/ontaraai1207/agentenv-compare/issues/5) |
+| Browser testing | [Check Escape during text composition](https://github.com/ontaraai1207/artifactlens/issues/8) · [Try two different CSV delimiters](https://github.com/ontaraai1207/join-lens/issues/1) |
+| Interface design | [Explain what a filtered report exports](https://github.com/ontaraai1207/linkproof/issues/8) · [Flag a partial monthly table](https://github.com/ontaraai1207/date-drift/issues/1) |
+| Documentation | [Show how to review a two-page GitHub Actions export](https://github.com/ontaraai1207/runmatrix-review/issues/1) |
+
+Thanks to AmiyaRabbit123 for [testing the difference between a deleted file and an omitted path in EOL Lens](https://github.com/ontaraai1207/eol-lens/pull/2). The test checks both cases in one small example.
