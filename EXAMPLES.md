@@ -1,4 +1,4 @@
-# Six checks you can repeat locally
+# Seven checks you can repeat locally
 
 Pick the symptom closest to yours. Each example gives you a result to compare with your own. Please keep private projects, file paths, snapshots and documents off public threads.
 
@@ -94,3 +94,13 @@ python runmatrix.py --run examples/run.json --jobs examples/jobs-skipped.json --
 ```
 
 Expect `REVIEW BLOCKED` and exit code 1. The synthetic job succeeded but its required `Run tests` step was skipped. Substitute `examples/jobs.json` to see a match. Inspect real test logs separately.
+
+## My invoice total grew after a join
+
+[Open Join Lens](https://ontaraai1207.github.io/join-lens/) with its built-in example. No files are required.
+
+1. In the left join, three invoices become five rows. The original 60,000 becomes 110,000 because two invoices each match two payments.
+2. Choose **Inner join** and click **Analyze impact**. The total falls to 100,000 across four rows. The unmatched 10,000 invoice disappears, but the repeated amounts remain.
+3. Select **Show local matching key values** to see which two invoices repeat. Use only the example when sharing results.
+
+[Download the standalone HTML](https://github.com/ontaraai1207/join-lens/releases/download/v0.1.0-beta.1/index.html) to run offline.
