@@ -1,4 +1,4 @@
-# Seven checks you can repeat locally
+# Eight checks you can repeat locally
 
 Pick the symptom closest to yours. Each example gives you a result to compare with your own. Please keep private projects, file paths, snapshots and documents off public threads.
 
@@ -104,3 +104,11 @@ Expect `REVIEW BLOCKED` and exit code 1. The synthetic job succeeded but its req
 3. Select **Show local matching key values** to see which two invoices repeat. Use only the example when sharing results.
 
 [Download the standalone HTML](https://github.com/ontaraai1207/join-lens/releases/download/v0.1.0-beta.1/index.html) to run offline.
+
+## The annual total matches but the monthly reports disagree
+
+[Open Date Drift](https://ontaraai1207.github.io/date-drift/) with its built-in example. You can also [download the standalone HTML](https://github.com/ontaraai1207/date-drift/releases/download/v0.1.0-beta.1/index.html) and open it offline.
+
+1. Find the input total of 80,000 and the one ambiguous record.
+2. Compare April across the two columns. The day-first total is 10,000 and the month-first total is 60,000. May changes by the same amount in the opposite direction.
+3. Select **Show source date text**. The 50,000 entry reads `04/05/2027`. It could mean 4 May or 5 April. Check the source before choosing either interpretation.
