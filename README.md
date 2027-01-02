@@ -4,7 +4,7 @@ I'm from India. I used to spend hours talking through startup ideas with ChatGPT
 
 The first tool I made started with a small frustration. I kept hitting usage limits while coding, and I couldn't tell how much of my project I actually needed to share for one bug fix.
 
-[Try four local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md) · [Browse open starter tasks](https://github.com/issues?q=user%3Aontaraai1207+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+[Try four local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
 
 ## What I'm building
 
@@ -20,11 +20,11 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 All four tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
 
-Here are four small contributions you can start with. Check the issue for an existing volunteer before you begin.
+### Try one task and tell me what happened
 
-| Project | First contribution |
-| --- | --- |
-| AgentEnv Compare | [Test two paths pointing to the same executable](https://github.com/ontaraai1207/agentenv-compare/issues/2) |
-| Context Weigh | [Suggest a file you’d keep in the 120-token challenge](https://github.com/ontaraai1207/context-weigh/issues/8) |
-| LinkProof | [Test finding a changed link by either URL](https://github.com/ontaraai1207/linkproof/issues/6) |
-| ArtifactLens | [Test how Escape and Clear filters differ](https://github.com/ontaraai1207/artifactlens/issues/6) |
+| If you’re working on… | Try this | Share one observation |
+| --- | --- | --- |
+| AI coding agents | [Compare one command in two environments](https://github.com/ontaraai1207/agentenv-compare#compare-two-environments) | [Did the result explain the failure?](https://github.com/ontaraai1207/agentenv-compare/issues/1) |
+| A bug fix with limited context | [Choose files with 120 tokens](https://ontaraai1207.github.io/context-weigh/try.html#challenge) | [Which file would you swap?](https://github.com/ontaraai1207/context-weigh/issues/8) |
+| A document going to print | [Try the example and search for `/old`](https://ontaraai1207.github.io/linkproof/) | [Which link needs attention first?](https://github.com/ontaraai1207/linkproof/issues/4) |
+| A GitHub Actions release | [Find `theme.css` in Archive only](https://ontaraai1207.github.io/artifactlens/demo.html) | [Where will the stylesheet land?](https://github.com/ontaraai1207/artifactlens/issues/4) |
