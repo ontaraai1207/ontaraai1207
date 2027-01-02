@@ -9,7 +9,7 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 - [One more token, six fewer files](https://ontaraai1207.github.io/context-weigh/one-token.html) — Why seven files can miss the test you’re trying to fix.
 - [One PATH change, three different results](https://ontaraai1207.github.io/context-weigh/same-command.html) — Check for a missing command, a fallback and a shared target without running the tools.
 
-[Follow via RSS](https://ontaraai1207.github.io/context-weigh/notes.xml) · [Try six local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
+[Follow via RSS](https://ontaraai1207.github.io/context-weigh/notes.xml) · [Try seven local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
 
 ## What I'm building
 
@@ -25,9 +25,11 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 **[RunMatrix Review](https://github.com/ontaraai1207/runmatrix-review)** checks exported GitHub Actions data against the jobs and steps you expected. [Try a successful job that skipped its tests](https://github.com/ontaraai1207/runmatrix-review#use). The review runs offline and needs no GitHub token. [Get the beta](https://github.com/ontaraai1207/runmatrix-review/releases/tag/v0.1.0-beta.1).
 
+**[Join Lens](https://github.com/ontaraai1207/join-lens)** shows how three invoices totaling 60,000 can turn into five rows totaling 110,000 when two invoices have split payments. [Try the example](https://ontaraai1207.github.io/join-lens/) or [download the offline HTML](https://github.com/ontaraai1207/join-lens/releases/download/v0.1.0-beta.1/index.html). Your CSV files stay in your browser.
+
 ## Want to help?
 
-All six tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
+All seven tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
 
 ### Try one task and tell me what happened
 
@@ -39,3 +41,4 @@ All six tools run locally. If one earns a spot in your workflow, a star on its r
 | A GitHub Actions release | [Find `theme.css` in Archive only](https://ontaraai1207.github.io/artifactlens/demo.html) | [Where will the stylesheet land?](https://github.com/ontaraai1207/artifactlens/issues/4) |
 | A surprisingly large diff | [Compare two snapshots](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#one-edit-changed-every-line) | Which change did the comparison flag? |
 | A CI matrix | [Check a skipped step](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#a-successful-job-skipped-a-required-step) | Which step would you require? |
+| Spreadsheet joins | [Switch from left to inner](https://ontaraai1207.github.io/join-lens/) | Which invoice disappears? |
