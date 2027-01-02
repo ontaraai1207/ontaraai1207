@@ -4,7 +4,12 @@ I'm from India. I used to spend hours talking through startup ideas with ChatGPT
 
 The first tool I made started with a small frustration. I kept hitting usage limits while coding, and I couldn't tell how much of my project I actually needed to share for one bug fix.
 
-[Try four local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
+## Developer notes
+
+- [One more token, six fewer files](https://ontaraai1207.github.io/context-weigh/one-token.html) — Why seven files can miss the test you’re trying to fix.
+- [One PATH change, three different results](https://ontaraai1207.github.io/context-weigh/same-command.html) — Check for a missing command, a fallback and a shared target without running the tools.
+
+[Follow via RSS](https://ontaraai1207.github.io/context-weigh/notes.xml) · [Try four local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
 
 ## What I'm building
 
