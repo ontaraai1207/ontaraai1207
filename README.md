@@ -6,6 +6,7 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 ## Developer notes
 
+- [Two ways a spreadsheet can be off by 50,000](https://ontaraai1207.github.io/context-weigh/csv-checks.html) — Try two CSV puzzles about split payments and date order.
 - [One more token, six fewer files](https://ontaraai1207.github.io/context-weigh/one-token.html) — Why seven files can miss the test you’re trying to fix.
 - [One PATH change, three different results](https://ontaraai1207.github.io/context-weigh/same-command.html) — Check for a missing command, a fallback and a shared target without running the tools.
 
@@ -41,7 +42,16 @@ All eight tools run locally. If one earns a spot in your workflow, a star on its
 | A bug fix with limited context | [Choose files with 120 tokens](https://ontaraai1207.github.io/context-weigh/try.html#challenge) | [Which file would you swap?](https://github.com/ontaraai1207/context-weigh/issues/8) |
 | A document going to print | [Try the example and search for `/old`](https://ontaraai1207.github.io/linkproof/) | [Which link needs attention first?](https://github.com/ontaraai1207/linkproof/issues/4) |
 | A GitHub Actions release | [Find `theme.css` in Archive only](https://ontaraai1207.github.io/artifactlens/demo.html) | [Where will the stylesheet land?](https://github.com/ontaraai1207/artifactlens/issues/4) |
-| A surprisingly large diff | [Compare two snapshots](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#one-edit-changed-every-line) | Which change did the comparison flag? |
-| A CI matrix | [Check a skipped step](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#a-successful-job-skipped-a-required-step) | Which step would you require? |
-| Spreadsheet joins | [Switch from left to inner](https://ontaraai1207.github.io/join-lens/) | Which invoice disappears? |
-| CSV dates | [Compare April and May](https://ontaraai1207.github.io/date-drift/) | Which total stays the same? |
+| A surprisingly large diff | [Compare two snapshots](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#one-edit-changed-every-line) | [Which change did the comparison flag?](https://github.com/ontaraai1207/eol-lens/issues/new?title=Example%20feedback%20%E2%80%94%20Which%20change%20did%20the%20comparison%20flag%3F) |
+| A CI matrix | [Check a skipped step](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#a-successful-job-skipped-a-required-step) | [Which step would you require?](https://github.com/ontaraai1207/runmatrix-review/issues/new?title=Example%20feedback%20%E2%80%94%20Which%20step%20would%20you%20require%3F) |
+| Spreadsheet joins | [Switch from left to inner](https://ontaraai1207.github.io/join-lens/) | [Which invoice disappears?](https://github.com/ontaraai1207/join-lens/issues/new?title=Example%20feedback%20%E2%80%94%20Which%20invoice%20disappears%3F) |
+| CSV dates | [Compare April and May](https://ontaraai1207.github.io/date-drift/) | [Which total stays the same?](https://github.com/ontaraai1207/date-drift/issues/new?title=Example%20feedback%20%E2%80%94%20Which%20total%20stays%20the%20same%3F) |
+
+### Small contributions
+
+If you prefer to work on a concrete example, check the discussion for an existing volunteer first.
+
+- Python · [Distinguish a deleted file from an omitted path](https://github.com/ontaraai1207/eol-lens/issues/1)
+- Documentation · [Show a two-page GitHub Actions export](https://github.com/ontaraai1207/runmatrix-review/issues/1)
+- Browser testing · [Try two different CSV delimiters](https://github.com/ontaraai1207/join-lens/issues/1)
+- Interface design · [Make incomplete monthly tables easier to spot](https://github.com/ontaraai1207/date-drift/issues/1)
