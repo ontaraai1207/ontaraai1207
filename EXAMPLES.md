@@ -1,4 +1,4 @@
-# Four checks you can repeat locally
+# Six checks you can repeat locally
 
 Pick the symptom closest to yours. Each example gives you a result to compare with your own. Please keep private projects, file paths, snapshots and documents off public threads.
 
@@ -70,3 +70,27 @@ context-weigh select login --budget 7
 With the default byte estimate, the implementation costs 356 tokens and the test costs 7. A budget of 6 selected nothing, 7 selected the test alone and 363 selected both. A shortlist can still miss the code needed for the fix. Review it before sharing.
 
 [Which file did you expect to see?](https://github.com/ontaraai1207/context-weigh/issues/new?template=selection.yml)
+
+## One edit changed every line
+
+[EOL Lens](https://github.com/ontaraai1207/eol-lens) · Run in a fresh copy of the repository with Python 3.10 or newer. Use a directory where `demo.txt`, `before.json` and `after.json` do not exist.
+
+```sh
+python -c 'from pathlib import Path;Path("demo.txt").write_bytes(b"a\r\n")'
+python eol_lens.py capture --root . --out before.json demo.txt
+python -c 'from pathlib import Path;Path("demo.txt").write_bytes(b"a\n")'
+python eol_lens.py capture --root . --out after.json demo.txt
+python eol_lens.py compare before.json after.json --check
+```
+
+In a POSIX shell or PowerShell, expect `crlf_lf_only` and exit code 1. Repeat with fresh snapshots and change the second line of sample data to `b"b\n"` to see `other_byte_changes`.
+
+## A successful job skipped a required step
+
+[RunMatrix Review](https://github.com/ontaraai1207/runmatrix-review) · Run from the project root with Python 3.10 or newer.
+
+```sh
+python runmatrix.py --run examples/run.json --jobs examples/jobs-skipped.json --expect examples/expected.json --require-attempt
+```
+
+Expect `REVIEW BLOCKED` and exit code 1. The synthetic job succeeded but its required `Run tests` step was skipped. Substitute `examples/jobs.json` to see a match. Inspect real test logs separately.
