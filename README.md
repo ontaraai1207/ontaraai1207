@@ -21,9 +21,9 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 **[AgentEnv Compare](https://github.com/ontaraai1207/agentenv-compare)** checks why a command like Git might work in your terminal and disappear inside an AI coding agent. It compares where each environment finds the command without running it. [Read a sample report](https://github.com/ontaraai1207/agentenv-compare/blob/main/DEMO.txt) or [try the beta](https://github.com/ontaraai1207/agentenv-compare/releases/tag/v0.1.0-beta.1). [What did you check next?](https://github.com/ontaraai1207/agentenv-compare/issues/1)
 
-**[EOL Lens](https://github.com/ontaraai1207/eol-lens)** helps when a one-line edit makes the whole file look different. Compare two snapshots to see whether only CRLF and LF changed or other bytes changed too. [See a sample comparison](https://github.com/ontaraai1207/eol-lens/blob/main/DEMO.txt).
+**[EOL Lens](https://github.com/ontaraai1207/eol-lens)** helps when a one-line edit makes the whole file look different. Compare two snapshots to see whether only CRLF and LF changed or other bytes changed too. [See a sample comparison](https://github.com/ontaraai1207/eol-lens/blob/main/DEMO.txt) or [get the beta](https://github.com/ontaraai1207/eol-lens/releases/tag/v0.1.0-beta.1).
 
-**[RunMatrix Review](https://github.com/ontaraai1207/runmatrix-review)** checks exported GitHub Actions data against the jobs and steps you expected. [Try a successful job that skipped its tests](https://github.com/ontaraai1207/runmatrix-review#use). The review runs offline and needs no GitHub token.
+**[RunMatrix Review](https://github.com/ontaraai1207/runmatrix-review)** checks exported GitHub Actions data against the jobs and steps you expected. [Try a successful job that skipped its tests](https://github.com/ontaraai1207/runmatrix-review#use). The review runs offline and needs no GitHub token. [Get the beta](https://github.com/ontaraai1207/runmatrix-review/releases/tag/v0.1.0-beta.1).
 
 ## Want to help?
 
