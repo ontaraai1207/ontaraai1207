@@ -9,7 +9,7 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 - [One more token, six fewer files](https://ontaraai1207.github.io/context-weigh/one-token.html) — Why seven files can miss the test you’re trying to fix.
 - [One PATH change, three different results](https://ontaraai1207.github.io/context-weigh/same-command.html) — Check for a missing command, a fallback and a shared target without running the tools.
 
-[Follow via RSS](https://ontaraai1207.github.io/context-weigh/notes.xml) · [Try seven local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
+[Follow via RSS](https://ontaraai1207.github.io/context-weigh/notes.xml) · [Try eight local troubleshooting examples](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md)
 
 ## What I'm building
 
@@ -27,9 +27,11 @@ The first tool I made started with a small frustration. I kept hitting usage lim
 
 **[Join Lens](https://github.com/ontaraai1207/join-lens)** shows how three invoices totaling 60,000 can turn into five rows totaling 110,000 when two invoices have split payments. [Try the example](https://ontaraai1207.github.io/join-lens/) or [download the offline HTML](https://github.com/ontaraai1207/join-lens/releases/download/v0.1.0-beta.1/index.html). Your CSV files stay in your browser.
 
+**[Date Drift](https://github.com/ontaraai1207/date-drift)** shows how a single date can move 50,000 between April and May while the overall total stays the same. [Compare both readings](https://ontaraai1207.github.io/date-drift/) or [download the offline HTML](https://github.com/ontaraai1207/date-drift/releases/download/v0.1.0-beta.1/index.html). You choose the columns. The tool never picks a date order for you.
+
 ## Want to help?
 
-All seven tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
+All eight tools run locally. If one earns a spot in your workflow, a star on its repository helps other developers find it. If you tried one, I'd love to hear what you expected, what happened and where you got stuck. Please use made-up filenames and links. Keep snapshots and private documents off GitHub.
 
 ### Try one task and tell me what happened
 
@@ -42,3 +44,4 @@ All seven tools run locally. If one earns a spot in your workflow, a star on its
 | A surprisingly large diff | [Compare two snapshots](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#one-edit-changed-every-line) | Which change did the comparison flag? |
 | A CI matrix | [Check a skipped step](https://github.com/ontaraai1207/ontaraai1207/blob/main/EXAMPLES.md#a-successful-job-skipped-a-required-step) | Which step would you require? |
 | Spreadsheet joins | [Switch from left to inner](https://ontaraai1207.github.io/join-lens/) | Which invoice disappears? |
+| CSV dates | [Compare April and May](https://ontaraai1207.github.io/date-drift/) | Which total stays the same? |
